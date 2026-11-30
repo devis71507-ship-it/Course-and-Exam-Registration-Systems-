@@ -1,8 +1,8 @@
 # Course-Reservation-and-Exam-registration-systems
 
-# Reg No:
-# Name:
-# Date:
+# Reg No: 212225100008
+# Name: DEVI S
+# Date: 30/11/2026
 
 
 # AIM:
@@ -41,6 +41,7 @@ Specifying the context and requirements of a system
 
 
 
+<img width="548" height="534" alt="image" src="https://github.com/user-attachments/assets/fbaca924-f21f-4824-8136-7cbdbd87ccc2" />
 
 
 
@@ -59,6 +60,7 @@ Visually express any specific needs of a system and disseminate that information
 
 Create detailed charts that…
 
+<img width="1494" height="1128" alt="image" src="https://github.com/user-attachments/assets/d8cb7b64-ea37-4cfd-925b-0ac3ac5a1816" />
 
 
 # COMMUNICTION DIAGRAM:
@@ -68,6 +70,7 @@ A communication diagram offers the same information as a sequence diagram, but w
 Communication diagrams offer benefits similar to sequence diagrams, but they will offer a better understanding of how components communicate and interact with each other rather than solely emphasizing the sequence of events. They can be a useful reference for businesses, organizations, and engineers who need to visualize and understand the physical communications within a program. Try drawing a sequence diagram to:
 
 
+<img width="1500" height="1044" alt="image" src="https://github.com/user-attachments/assets/215999f1-525a-4847-9338-121566117aca" />
 
 
 # PACKAGE DIAGRAM:
@@ -81,6 +84,7 @@ A well-designed package diagram provides numerous benefits to those looking to c
 
 
 
+<img width="1412" height="822" alt="image" src="https://github.com/user-attachments/assets/b4bbc65a-cfdf-45e1-a4d4-a6df3eb1397b" />
 
 
 
@@ -98,6 +102,7 @@ Demonstrate the logic of an algorithm.
 Describe the steps performed in a UML use case.
 
 
+<img width="1456" height="1180" alt="image" src="https://github.com/user-attachments/assets/43646b5f-db27-4b88-a57a-99b6fe3c8b33" />
 
 
 
@@ -120,6 +125,7 @@ Plan and understand the detailed functionality of an existing or future scenario
 
 
 
+<img width="1504" height="1288" alt="image" src="https://github.com/user-attachments/assets/c0b89ef3-633a-4d4b-9b62-e3be2cf8d8eb" />
 
 
 
