@@ -41,7 +41,7 @@ Specifying the context and requirements of a system
 
 
 
-<img width="548" height="534" alt="image" src="https://github.com/user-attachments/assets/fbaca924-f21f-4824-8136-7cbdbd87ccc2" />
+<img width="1480" height="1264" alt="image" src="https://github.com/user-attachments/assets/e28c2ec1-f634-4281-84e5-c11fc3256c66" />
 
 
 
